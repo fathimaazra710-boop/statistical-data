@@ -1,0 +1,8 @@
+Requirements
+
+pandas
+NumPy
+SciPy
+Matplotlib
+seaborn
+
